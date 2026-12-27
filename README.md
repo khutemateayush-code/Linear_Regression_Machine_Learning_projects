@@ -131,6 +131,6 @@ If you find this project useful, please give it a star.
 
 ## 📬 Contact
 
-- GitHub: [Your GitHub Profile](https://github.com/khutemateayush-code)
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/ayush-khutemate-ab895)
+- GitHub: [My GitHub Profile](https://github.com/khutemateayush-code)
+- LinkedIn: [My LinkedIn Profile](https://linkedin.com/in/ayush-khutemate-ab895)
 ```
